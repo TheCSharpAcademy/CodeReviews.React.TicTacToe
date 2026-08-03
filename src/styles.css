@@ -71,6 +71,10 @@ body {
   width: 34px;
 }
 
+.square.highlight {
+  background: #ffeb3b;
+}
+
 .board-row:after {
   clear: both;
   content: '';
